@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ComStory — Agence de communication à Paris et en Seine-et-Marne</title>
+<meta name="claude:search" content="Site vitrine d'une agence de communication avec un grand titre italique, des services présentés en panneaux plein écran qui s'empilent au défilement, une méthode en quatre étapes et un formulaire de contact. Palette blanc, beige, bleu nuit et bleu pétrole. Landing page, one-page agence.">
+<meta name="description" content="ComStory, agence de communication à Paris et en Seine-et-Marne : stratégie, community management, shooting photo, vidéo, création de site, référencement Google, et une offre de branding personnel.">
+<link rel="icon" type="image/png" href="icone-comstory.png">
+<link rel="apple-touch-icon" href="icone-comstory.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--nuit:#0F1B2D;--nuit-2:#0A1220;--petrole:#1F5F6B;--petrole-2:#16404A;--beige:#EFE8DC;--beige-2:#F7F3EC;--sable:#E8DCC6;--ligne:#E6DFD2;--texte:#3A4250;--gris:#5E6573}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Manrope',system-ui,sans-serif;color:var(--nuit);background:#fff;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+.serif{font-family:'Fraunces',serif}
+.label{font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+.wrap{max-width:1200px;margin:0 auto}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background .3s,color .3s;border:0;cursor:pointer;font-family:inherit}
+.pill-sable{background:var(--sable);color:var(--nuit)}
+.pill-nuit{background:var(--nuit);color:#fff}
+.pill:hover{background:var(--petrole);color:#fff}
+
+/* Menu flottant */
+header{position:fixed;top:16px;left:0;right:0;z-index:50;display:flex;justify-content:center;padding:0 16px;pointer-events:none}
+nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(880px,100%);padding:10px 10px 10px 22px;border-radius:999px;background:rgba(15,27,45,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 32px rgba(0,0,0,.18)}
+nav .logo img{height:30px;width:auto}
+nav .links{display:flex;gap:22px;font-size:13px;font-weight:500;white-space:nowrap}
+nav .links a{color:#F3EEE6;text-decoration:none}
+nav .links a:hover{color:#fff}
+nav .pill{white-space:nowrap;min-height:44px;padding:0 20px;font-size:13px;letter-spacing:0;text-transform:none;font-weight:600}
+
+/* En-tête */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:140px 24px 80px;text-align:center;color:#fff;background:#000;overflow:hidden}
+.hero-fond{position:absolute;inset:-30px;background:url(photos/accueil.jpg) center/cover no-repeat;filter:blur(5px) brightness(.75)}
+.hero-fond::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,32,.35),rgba(10,18,32,.55))}
+.hero > *:not(.hero-fond){position:relative}
+.hero .top{position:absolute !important;top:100px;left:0;right:0;display:flex;justify-content:space-between;padding:0 clamp(20px,4vw,56px);color:#E6DFD2}
+.hero h1{margin:0}
+.hero-logo{width:clamp(260px,52vw,680px);height:auto;filter:drop-shadow(0 6px 30px rgba(0,0,0,.35))}
+.hero .kicker{margin:28px 0 0;font-weight:300;font-size:clamp(26px,3.4vw,46px)}
+.hero .kicker em{color:var(--sable)}
+.hero .intro{margin:20px 0 0;max-width:520px;font-size:17px;line-height:1.6;color:#EDE7DC}
+.cue{position:absolute !important;right:clamp(20px,4vw,56px);bottom:80px;writing-mode:vertical-rl;color:#E6DFD2;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+
+/* Services empilés */
+.services-head{text-align:center;padding:40px 24px 56px}
+h2{margin:12px 0 0;font-family:'Fraunces',serif;font-weight:300;font-size:clamp(40px,5vw,72px);letter-spacing:-.02em}
+h2 em{color:var(--petrole)}
+.panel{position:sticky;top:0;display:flex;align-items:center;min-height:100vh;padding:96px clamp(24px,5vw,72px) 48px;text-decoration:none;border-top:1px solid var(--ligne);background:#fff}
+.panel:nth-of-type(even){background:var(--beige-2)}
+.panel .inner{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(32px,5vw,80px);width:100%;max-width:1200px;margin:0 auto}
+.panel .txt{flex:1 1 380px;display:flex;flex-direction:column;gap:16px}
+.panel .label{color:var(--petrole)}
+.panel h3{margin:0;font-family:'Fraunces',serif;font-weight:400;font-size:clamp(36px,4.5vw,64px);line-height:1.05;letter-spacing:-.02em}
+.panel p{margin:0;font-size:17px;line-height:1.6;color:var(--texte)}
+.more{display:inline-flex;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:gap .3s}
+.panel:hover .more{gap:16px}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo:has(img){padding:0}
+.photo{flex:1 1 380px;aspect-ratio:1/1;max-height:72vh;border-radius:24px;background:var(--beige);overflow:hidden;color:var(--gris);font-size:12px;padding:20px}
+
+/* Agence (bloc pétrole) */
+.agence{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:820px;padding:0 24px;color:#fff;background:var(--petrole-2);overflow:hidden}
+.agence .bg{position:absolute;inset:0;background:#1F4A55 url(photos/p18.jpg) center/cover no-repeat}
+.agence .voile{position:absolute;inset:0;background:rgba(10,18,32,.45)}
+.agence .content{position:relative;max-width:640px;display:flex;flex-direction:column;align-items:center;gap:24px}
+.agence .content img{height:clamp(44px,6vw,72px);width:auto}
+.agence p{margin:0;font-size:17px;line-height:1.65;color:#F3EEE6}
+@supports (animation-timeline: view()){
+  .agence{animation:grow linear both;animation-timeline:view();animation-range:entry 10% cover 50%}
+  @keyframes grow{from{clip-path:inset(10% 14% 10% 14% round 32px)}to{clip-path:inset(0 0 0 0 round 0)}}
+}
+
+/* Branding personnel */
+.bp{position:relative;z-index:2;background:var(--beige-2);padding:120px 24px}
+.bp .haut{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(32px,6vw,96px)}
+.bp .haut .txt{flex:1 1 420px;display:flex;flex-direction:column;gap:20px}
+.bp h2{font-size:clamp(48px,6.5vw,96px);line-height:1}
+.bp .accroche{margin:0;font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:clamp(24px,2.6vw,34px);line-height:1.3;color:var(--petrole)}
+.bp .intro{margin:0;font-size:17px;line-height:1.65;color:var(--texte);max-width:560px}
+.bp .portrait{flex:1 1 340px;max-width:460px;aspect-ratio:4/5;border-radius:28px;background:var(--beige);color:var(--gris);font-size:12px;padding:20px}
+.metiers{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.metiers span{padding:10px 18px;border-radius:999px;border:1px solid var(--nuit);font-size:14px;font-weight:500}
+.piliers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:80px}
+.pilier{background:#fff;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:12px}
+.pilier h3{margin:0;font-family:'Fraunces',serif;font-weight:400;font-size:28px}
+.pilier p{margin:0;font-size:15px;line-height:1.6;color:var(--texte)}
+.shooting-bp{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-top:96px}
+.shooting-bp h3{margin:12px 0 0;font-family:'Fraunces',serif;font-weight:300;font-size:clamp(32px,4vw,52px);line-height:1.05}
+.shooting-bp p{margin:0;max-width:480px;font-size:17px;line-height:1.6;color:var(--texte)}
+.portraits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;margin-top:40px}
+.portraits figure{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:3/4;background:var(--beige)}
+.portraits img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.portraits figure:hover img{transform:scale(1.04)}
+.bp .note{margin:40px 0 0;font-size:14px;color:var(--gris);max-width:720px}
+
+/* Réalisations qui défilent */
+.real{position:relative;z-index:2;background:#fff;padding:120px 0;overflow:hidden;border-top:1px solid var(--ligne)}
+.real .tete{text-align:center;padding:0 24px;margin-bottom:56px}
+.real .tete p{margin:20px auto 0;max-width:620px;font-size:17px;line-height:1.6;color:var(--texte)}
+.secteurs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+.secteurs span{padding:8px 16px;border-radius:999px;background:var(--beige-2);font-size:13px;font-weight:600}
+.rangee{display:flex;gap:20px;width:max-content;animation:defile 70s linear infinite}
+.rangee + .rangee{margin-top:20px;animation-direction:reverse;animation-duration:80s}
+.real:hover .rangee{animation-play-state:paused}
+@keyframes defile{to{transform:translateX(-50%)}}
+.carte{margin:0;flex:none;width:clamp(220px,22vw,300px);border-radius:20px;overflow:hidden;background:var(--beige-2)}
+.carte img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.carte div{padding:14px 18px 18px;display:flex;flex-direction:column;gap:4px}
+.carte span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--petrole);font-weight:600}
+.carte strong{font-family:'Fraunces',serif;font-weight:400;font-size:20px}
+@media (prefers-reduced-motion: reduce){.rangee{animation:none}.real .piste{overflow-x:auto}}
+
+/* Chiffres, méthode, contact */
+section.std{position:relative;z-index:2;padding:120px 24px}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:48px;text-align:center}
+.chiffres .n{font-family:'Fraunces',serif;font-weight:300;font-size:96px;line-height:1}
+.chiffres p{margin:12px 0 0;font-size:15px;color:var(--texte)}
+.methode{background:var(--beige)}
+.etapes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:56px}
+.etape{display:flex;flex-direction:column;gap:16px;padding:32px 0;border-top:1px solid var(--nuit)}
+.etape .num{font-family:'Fraunces',serif;font-size:40px;color:var(--petrole)}
+.etape h3{margin:0;font-size:20px;font-weight:600}
+.etape p{margin:0;font-size:15px;line-height:1.6;color:var(--texte)}
+.contact{background:#fff;border-top:1px solid var(--ligne);text-align:center}
+.contact h2{font-size:clamp(48px,7vw,104px);line-height:1;letter-spacing:-.03em}
+.contact .sub{margin:24px 0 40px;font-size:17px;color:var(--texte)}
+form{max-width:640px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left}
+form .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+input,select,textarea{font:inherit;font-weight:400;font-size:15px;padding:14px 16px;border:1px solid var(--ligne);border-radius:14px;background:var(--beige-2);color:var(--nuit)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--petrole);outline-offset:1px}
+textarea{min-height:120px;resize:vertical}
+form .pill{justify-self:center}
+
+footer{position:relative;z-index:2;background:var(--nuit-2);color:#D9CDB8;padding:64px 24px 32px}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px}
+footer img{height:36px;width:auto}
+footer .cols{display:flex;flex-wrap:wrap;gap:48px;font-size:14px}
+footer .cols div{display:flex;flex-direction:column;gap:8px}
+footer .cols strong{color:#fff}
+footer a{color:#D9CDB8;text-decoration:none}
+footer a:hover{color:#fff}
+footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px;color:#B3A792}
+
+/* Apparition au défilement */
+.reveal{opacity:0;transform:translateY(48px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.vu{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}.cue{animation:none}}
+@media (max-width:900px){nav .links,.hide-m{display:none}form{grid-template-columns:1fr}.panel{position:relative}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Menu principal">
+    <a href="#accueil" class="logo" aria-label="ComStory, accueil"><img src="logo-comstory-blanc.png" alt="ComStory"></a>
+    <div class="links">
+      <a href="#services">Services</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#branding-personnel">Branding personnel</a>
+      <a href="#agence">L'agence</a>
+    </div>
+    <a href="#contact" class="pill pill-sable">Prendre rendez-vous</a>
+  </nav>
+</header>
+
+<main>
+<section id="accueil" class="hero">
+  <div class="hero-fond" aria-hidden="true"></div>
+  <div class="top label"><span>Agence de communication · Paris &amp; 77</span><span class="hide-m">Réseaux — Site — Google</span></div>
+  <h1 class="reveal"><img src="logo-comstory-blanc.png" alt="ComStory" class="hero-logo"></h1>
+  <p class="kicker serif reveal">Rendez votre marque <em>visible</em></p>
+  <p class="intro reveal">Réseaux sociaux, photos, vidéos, site internet et référencement Google : on rend votre entreprise visible là où vos clients vous cherchent.</p>
+  <a href="#services" class="pill pill-sable reveal" style="margin-top:36px">Découvrir nos services</a>
+  <div class="cue label" aria-hidden="true">Défiler ↓</div>
+</section>
+
+<section id="services">
+  <div class="services-head reveal">
+    <span class="label" style="color:var(--gris)">Nos services</span>
+    <h2>Tout ce qu'il faut pour <em>être vu</em></h2>
+  </div>
+
+  <a href="#contact" class="panel"><div class="inner">
+    <div class="txt reveal"><span class="label">01 — Construire</span><h3>Stratégie &amp; plan d'action</h3><p>Audit, analyse de vos concurrents et plan concret sur 3 mois.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="photo"><img src="photos/s0b.jpg" style="object-position:50% 45%" alt="Présentation d'une stratégie de communication en réunion" loading="lazy"></div>
+  </div></a>
+
+  <a href="#contact" class="panel"><div class="inner">
+    <div class="txt reveal"><span class="label">02 — Animer</span><h3>Community management</h3><p>Vos réseaux animés chaque semaine, avec un contenu qui vous ressemble.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="photo"><img src="photos/s2.jpg" style="object-position:50% 50%" alt="Création de contenu : site mobile, profil Instagram et charte ComStory" loading="lazy"></div>
+  </div></a>
+
+  <a href="#contact" class="panel"><div class="inner">
+    <div class="txt reveal"><span class="label">03 — Montrer</span><h3>Shooting photo</h3><p>Vos lieux, vos produits et vos équipes, photographiés avec un appareil professionnel.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="photo"><img src="photos/s3.jpg" style="object-position:50% 72%" alt="Appareil photo Canon posé sur un ordinateur, shooting en cours" loading="lazy"></div>
+  </div></a>
+
+  <a href="#contact" class="panel"><div class="inner">
+    <div class="txt reveal"><span class="label">04 — Captiver</span><h3>Vidéo &amp; montage</h3><p>Reels, TikTok et vidéos de présentation, tournés et montés sur mesure.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="photo"><img src="photos/s4.jpg" style="object-position:50% 60%" alt="Chef dressant une assiette en cuisine, tournage vidéo" loading="lazy"></div>
+  </div></a>
+
+  <a href="#contact" class="panel"><div class="inner">
+    <div class="txt reveal"><span class="label">05 — Convertir</span><h3>Création &amp; refonte de site</h3><p>Sites vitrines et boutiques en ligne, pensés pour transformer vos visiteurs en clients.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="photo"><img src="photos/s1.jpg" style="object-position:50% 52%" alt="Refonte de site ComStory présentée sur un ordinateur portable" loading="lazy"></div>
+  </div></a>
+
+  <a href="#contact" class="panel"><div class="inner">
+    <div class="txt reveal"><span class="label">06 — Être trouvé</span><h3>Référencement Google</h3><p>Fiche Google optimisée, plus d'avis clients et SEO local : quand on cherche votre métier dans votre ville, c'est vous qu'on trouve.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="photo"><img src="photos/s5.jpg" style="object-position:50% 48%" alt="Recherche « Massage Paris » sur Google Maps affichée sur un téléphone" loading="lazy"></div>
+  </div></a>
+</section>
+
+<section id="realisations" class="real">
+  <div class="tete">
+    <span class="label reveal" style="color:var(--gris)">Nos réalisations</span>
+    <h2 class="reveal">On vous <em>accompagne</em></h2>
+    <p class="reveal">Hôtels, restaurants, marques de cosmétiques, spas, bijoutiers, cabinets : quelques-uns des shootings que nous avons réalisés.</p>
+    <div class="secteurs reveal"><span>Hôtellerie</span><span>Restauration</span><span>Cosmétique</span><span>Spa &amp; bien-être</span><span>Bijoux</span><span>Santé</span></div>
+  </div>
+  <div class="piste"><div class="rangee" id="rangee1"></div></div>
+  <div class="piste"><div class="rangee" id="rangee2"></div></div>
+</section>
+
+<section id="agence" class="agence">
+  <div class="bg"></div>
+  <div class="voile"></div>
+  <div class="content">
+    <span class="label" style="color:#D9CDB8">Agence de communication 360</span>
+    <img class="reveal" src="icone-comstory-blanc.png" alt="ComStory" style="height:clamp(80px,10vw,120px)">
+    <p class="reveal">Spas, restaurants, hôtels, instituts, cabinets : on construit votre image et on la fait vivre chaque mois, des réseaux sociaux jusqu'à Google.</p>
+    <a href="#contact" class="pill pill-sable">Parler de votre projet</a>
+  </div>
+</section>
+
+<section id="branding-personnel" class="bp">
+  <div class="wrap">
+    <div class="haut">
+      <div class="txt">
+        <span class="label reveal" style="color:var(--petrole)">Une offre à part</span>
+        <h2 class="reveal" style="margin:0">Branding personnel</h2>
+        <p class="accroche reveal">Qu'on vienne vous voir pour qui vous êtes.</p>
+        <p class="intro reveal">Vous n'êtes pas une marque comme les autres : c'est vous que vos clients choisissent. On construit votre image, on raconte votre parcours et on vous rend visible, pour que votre nom devienne une référence dans votre métier.</p>
+        <div class="metiers reveal"><span>Avocats</span><span>Thérapeutes</span><span>Psychologues</span><span>Dentistes</span><span>Chirurgiens</span><span>Entrepreneurs</span></div>
+      </div>
+      <div class="portrait reveal" style="padding:0;overflow:hidden"><img src="photos/bp2.jpg" alt="Portrait professionnel d'une entrepreneuse en studio" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+    </div>
+    <div class="piliers">
+      <div class="pilier reveal"><span class="label" style="color:var(--petrole)">Votre histoire</span><h3>Ce qui vous rend unique</h3><p>Entretien, positionnement, valeurs, parcours : on trouve ce qui vous distingue et on l'écrit avec vos mots.</p></div>
+      <div class="pilier reveal"><span class="label" style="color:var(--petrole)">Votre image</span><h3>Une présence qui inspire confiance</h3><p>Shooting portrait professionnel, on se déplace chez vous, vidéos de présentation et identité visuelle cohérente sur tous vos supports.</p></div>
+      <div class="pilier reveal"><span class="label" style="color:var(--petrole)">Votre visibilité</span><h3>Un nom qu'on retient</h3><p>LinkedIn, Instagram, fiche Google et site personnel, avec des contenus réguliers qui montrent votre expertise.</p></div>
+    </div>
+    <div class="shooting-bp">
+      <div class="reveal"><span class="label" style="color:var(--petrole)">Shooting portrait</span><h3>Des photos professionnelles,<br><em style="color:var(--petrole)">on se déplace</em> chez vous</h3></div>
+      <p class="reveal">Au cabinet, au bureau, chez vous ou en studio : on vient avec tout le matériel pour réaliser des portraits qui vous ressemblent et inspirent confiance.</p>
+    </div>
+    <div class="portraits">
+      <figure class="reveal"><img src="photos/bp1.jpg" alt="Portrait en noir et blanc d'une femme en veste noire" loading="lazy"></figure>
+      <figure class="reveal"><img src="photos/bp3.jpg" alt="Portrait en noir et blanc d'une femme qui rit, costume rayé" loading="lazy"></figure>
+      <figure class="reveal"><img src="photos/p11.jpg" alt="Portrait d'un dentiste dans son cabinet" loading="lazy"></figure>
+    </div>
+    <p class="note reveal">Pour les professions réglementées, chaque contenu respecte les règles de votre ordre et de votre déontologie.</p>
+    <a href="#contact" class="pill pill-nuit reveal" style="margin-top:32px">Construire mon image →</a>
+  </div>
+</section>
+
+<section class="std">
+  <div class="wrap chiffres">
+    <div class="reveal"><div class="n">6</div><p>expertises réunies dans une seule agence</p></div>
+    <div class="reveal"><div class="n">4</div><p>étapes, de l'audit au plan d'action</p></div>
+    <div class="reveal"><div class="n">3</div><p>mois pour voir les premiers résultats</p></div>
+  </div>
+</section>
+
+<section id="methode" class="std methode">
+  <div class="wrap">
+    <div class="reveal"><span class="label" style="color:var(--gris)">Notre méthode</span><h2>Quatre étapes, <em>zéro improvisation</em></h2></div>
+    <div class="etapes">
+      <div class="etape reveal"><span class="num">01</span><h3>Audit</h3><p>On analyse vos réseaux, votre site et votre fiche Google.</p></div>
+      <div class="etape reveal"><span class="num">02</span><h3>Analyse</h3><p>On étudie votre positionnement et vos concurrents locaux.</p></div>
+      <div class="etape reveal"><span class="num">03</span><h3>Stratégie</h3><p>On définit vos messages, vos contenus et vos objectifs.</p></div>
+      <div class="etape reveal"><span class="num">04</span><h3>Plan sur 3 mois</h3><p>On passe à l'action, avec un calendrier clair et un bilan chaque mois.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="std contact">
+  <div class="wrap">
+    <span class="label reveal" style="color:var(--petrole)">Premier échange de 30 minutes offert</span>
+    <h2 class="reveal" style="margin-top:20px">On passe <em>à l'action</em> ?</h2>
+    <p class="sub reveal">Parlez-nous de votre projet. Réponse sous 24 h, sans engagement.</p>
+    <!-- Remplacez VOTRE_ID par l'identifiant de votre formulaire Formspree -->
+    <form action="https://formspree.io/f/VOTRE_ID" method="POST">
+      <label>Nom et prénom<input name="nom" autocomplete="name" required></label>
+      <label>Entreprise<input name="entreprise" autocomplete="organization"></label>
+      <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+      <label>Téléphone<input type="tel" name="telephone" autocomplete="tel"></label>
+      <label class="full">Service souhaité
+        <select name="service">
+          <option>Stratégie &amp; plan d'action</option>
+          <option>Community management</option>
+          <option>Shooting photo</option>
+          <option>Vidéo &amp; montage</option>
+          <option>Création ou refonte de site</option>
+          <option>Référencement Google</option>
+          <option>Branding personnel</option>
+          <option>Je ne sais pas encore</option>
+        </select>
+      </label>
+      <label class="full">Lien Instagram ou site (facultatif)<input name="liens" placeholder="instagram.com/… ou www.…"></label>
+      <label class="full">Votre projet en quelques lignes<textarea name="message" required></textarea></label>
+      <button type="submit" class="pill pill-nuit full">Envoyer ma demande →</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <img src="logo-comstory-blanc.png" alt="ComStory">
+        <span style="font-size:14px">Agence de communication · Paris &amp; Seine-et-Marne</span>
+      </div>
+      <div class="cols">
+        <div><strong>Agence</strong><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#contact">Contact</a></div>
+        <div><strong>Suivez-nous</strong><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Google</a></div>
+      </div>
+    </div>
+    <div class="bas"><span>© 2027 ComStory</span><span>Mentions légales · Confidentialité · Cookies</span></div>
+  </div>
+</footer>
+
+<script>
+  // Cartes des réalisations (deux rangées qui défilent)
+  {
+    const r1 = [
+      ['p14','Hôtellerie','Petit-déjeuner au lit'],['p07','Restauration','Cuisine japonaise'],['p02','Cosmétique','Rituel de soin'],
+      ['p20','Spa & bien-être','Soin des pieds'],['p04','Bijoux','Perles et or'],['p12','Santé','Au cabinet dentaire'],
+      ['p16','Hôtellerie','Suite en lumière douce'],['p10','Restauration','Plat signature'],['p01','Cosmétique','Parfum en mouvement']
+    ];
+    const r2 = [
+      ['p18','Spa & bien-être','Cabine de soin'],['p05','Bijoux','Bagues au bord de l\'eau'],['p08','Restauration','Bistronomie'],
+      ['p15','Hôtellerie','Lecture du soir'],['p03','Cosmétique','Sérum'],['p13','Santé','Soin dentaire'],
+      ['p06','Bijoux','Lifestyle piscine'],['p09','Restauration','Table à partager'],['p17','Hôtellerie','Lumière du matin']
+    ];
+    const carte = ([f, s, t]) => `<figure class="carte"><img src="photos/${f}.jpg" alt="${s} : ${t}" loading="lazy"><div><span>${s}</span><strong>${t}</strong></div></figure>`;
+    const remplir = (id, liste) => { const h = liste.map(carte).join(''); document.getElementById(id).innerHTML = h + h; };
+    remplir('rangee1', r1);
+    remplir('rangee2', r2);
+  }
+
+  // Fait apparaître les textes quand ils arrivent à l'écran
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('vu'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
