@@ -165,6 +165,11 @@ h2 em{color:var(--petrole)}
 @media (prefers-reduced-motion: reduce){.rangee{animation:none}.real .piste{overflow-x:auto}}
 
 /* Chiffres, méthode, contact */
+.confiance{margin-top:72px;padding:0 24px}
+.clients{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid var(--ligne)}
+.clients li{display:flex;flex-direction:column;gap:6px;padding:28px 20px 28px 0;border-bottom:1px solid var(--ligne)}
+.clients strong{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(22px,2.2vw,28px);line-height:1.15;color:var(--nuit)}
+.clients span{font-size:13px;color:var(--gris)}
 .faq{background:#fff}
 .questions{margin-top:48px;max-width:860px;border-top:1px solid var(--ligne)}
 .q{border-bottom:1px solid var(--ligne)}
@@ -285,6 +290,16 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
   </div>
   <div class="piste"><div class="rangee" id="rangee1"></div></div>
   <div class="piste"><div class="rangee" id="rangee2"></div></div>
+  <div class="wrap confiance">
+    <span class="label" style="color:var(--gris)">Ils nous ont fait confiance</span>
+    <ul class="clients">
+      <li class="reveal"><strong>Hôtel Palais de Chaillot</strong><span>Hôtellerie · Paris 16e</span></li>
+      <li class="reveal"><strong>Hôtel Longchamp Élysées</strong><span>Hôtellerie · Paris 16e</span></li>
+      <li class="reveal"><strong>Spa Kari d'Or</strong><span>Spa & bien-être · Marrakech</span></li>
+      <li class="reveal"><strong>Hairliss Paris</strong><span>Beauté & cosmétique</span></li>
+      <li class="reveal"><strong>Le Scalini</strong><span>Restauration</span></li>
+    </ul>
+  </div>
 </section>
 
 <section id="agence" class="agence">
