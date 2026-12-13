@@ -165,6 +165,16 @@ h2 em{color:var(--petrole)}
 @media (prefers-reduced-motion: reduce){.rangee{animation:none}.real .piste{overflow-x:auto}}
 
 /* Chiffres, méthode, contact */
+.faq{background:#fff}
+.questions{margin-top:48px;max-width:860px;border-top:1px solid var(--ligne)}
+.q{border-bottom:1px solid var(--ligne)}
+.q summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;font-size:18px;font-weight:600;color:var(--nuit)}
+.q summary::-webkit-details-marker{display:none}
+.q summary::after{content:"+";font-family:'Fraunces',serif;font-size:28px;font-weight:300;color:var(--petrole);transition:transform .25s}
+.q[open] summary::after{transform:rotate(45deg)}
+.q p{margin:0 0 24px;max-width:720px;font-size:16px;line-height:1.7;color:var(--texte)}
+.contact .mail{margin:-24px 0 40px;font-size:15px;color:var(--texte)}
+.contact .mail a{color:var(--petrole);font-weight:600}
 section.std{position:relative;z-index:2;padding:120px 24px}
 .chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:48px;text-align:center}
 .chiffres .n{font-family:'Fraunces',serif;font-weight:300;font-size:96px;line-height:1}
@@ -339,12 +349,27 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
   </div>
 </section>
 
+<section id="faq" class="std faq">
+  <div class="wrap">
+    <div class="reveal"><span class="label" style="color:var(--gris)">Questions fréquentes</span><h2>Vos questions, <em>nos réponses</em></h2></div>
+    <div class="questions">
+      <details class="q reveal"><summary>Dans quelles villes intervenez-vous ?</summary><p>Nous intervenons à Paris, à Marne-la-Vallée, en Seine-et-Marne et dans toute l'Île-de-France. Pour les réseaux sociaux, le site internet et le référencement Google, nous pouvons aussi travailler à distance.</p></details>
+      <details class="q reveal"><summary>Comment se passe le premier rendez-vous ?</summary><p>Le premier échange de 30 minutes est offert. On fait le point sur votre activité, vos objectifs et ce que vous faites déjà, puis on vous envoie une proposition adaptée, sans engagement.</p></details>
+      <details class="q reveal"><summary>Vous déplacez-vous pour les shootings photo et vidéo ?</summary><p>Oui. Nous venons dans votre établissement, votre cabinet ou sur le lieu de votre choix, avec un appareil photo professionnel, pour montrer vos lieux, vos produits et vos équipes.</p></details>
+      <details class="q reveal"><summary>Pour quels types d'entreprises travaillez-vous ?</summary><p>Spas, instituts de beauté, restaurants, hôtels, marques de cosmétiques et de bijoux, cabinets et professions libérales, et plus largement les entrepreneurs qui veulent être plus visibles près de chez eux.</p></details>
+      <details class="q reveal"><summary>En combien de temps voit-on des résultats ?</summary><p>Chaque accompagnement suit un plan d'action sur 3 mois, avec un bilan chaque mois. Vous voyez concrètement ce qui a été publié, optimisé et mis en place, et l'évolution de votre visibilité.</p></details>
+      <details class="q reveal"><summary>Pouvez-vous améliorer ma fiche Google existante ?</summary><p>Oui. Nous optimisons votre fiche Google (catégories, description, photos, publications) et vous aidons à obtenir plus d'avis clients, pour apparaître quand on cherche votre métier dans votre ville.</p></details>
+      <details class="q reveal"><summary>Qu'est-ce que le branding personnel ?</summary><p>C'est un accompagnement pour les professionnels qui sont eux-mêmes leur marque : avocats, thérapeutes, dentistes, chirurgiens, entrepreneurs. On construit votre image, vos photos et vos messages pour que l'on vienne vous voir pour qui vous êtes.</p></details>
+    </div>
+  </div>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Dans quelles villes intervenez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous intervenons à Paris, à Marne-la-Vallée, en Seine-et-Marne et dans toute l'Île-de-France. Pour les réseaux sociaux, le site internet et le référencement Google, nous pouvons aussi travailler à distance."}}, {"@type": "Question", "name": "Comment se passe le premier rendez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Le premier échange de 30 minutes est offert. On fait le point sur votre activité, vos objectifs et ce que vous faites déjà, puis on vous envoie une proposition adaptée, sans engagement."}}, {"@type": "Question", "name": "Vous déplacez-vous pour les shootings photo et vidéo ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Nous venons dans votre établissement, votre cabinet ou sur le lieu de votre choix, avec un appareil photo professionnel, pour montrer vos lieux, vos produits et vos équipes."}}, {"@type": "Question", "name": "Pour quels types d'entreprises travaillez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Spas, instituts de beauté, restaurants, hôtels, marques de cosmétiques et de bijoux, cabinets et professions libérales, et plus largement les entrepreneurs qui veulent être plus visibles près de chez eux."}}, {"@type": "Question", "name": "En combien de temps voit-on des résultats ?", "acceptedAnswer": {"@type": "Answer", "text": "Chaque accompagnement suit un plan d'action sur 3 mois, avec un bilan chaque mois. Vous voyez concrètement ce qui a été publié, optimisé et mis en place, et l'évolution de votre visibilité."}}, {"@type": "Question", "name": "Pouvez-vous améliorer ma fiche Google existante ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Nous optimisons votre fiche Google (catégories, description, photos, publications) et vous aidons à obtenir plus d'avis clients, pour apparaître quand on cherche votre métier dans votre ville."}}, {"@type": "Question", "name": "Qu'est-ce que le branding personnel ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est un accompagnement pour les professionnels qui sont eux-mêmes leur marque : avocats, thérapeutes, dentistes, chirurgiens, entrepreneurs. On construit votre image, vos photos et vos messages pour que l'on vienne vous voir pour qui vous êtes."}}]}</script>
+</section>
 <section id="contact" class="std contact">
   <div class="wrap">
     <span class="label reveal" style="color:var(--petrole)">Premier échange de 30 minutes offert</span>
     <h2 class="reveal" style="margin-top:20px">On passe <em>à l'action</em> ?</h2>
     <p class="sub reveal">Parlez-nous de votre projet. Réponse sous 24 h, sans engagement.</p>
-    <!-- Remplacez VOTRE_ID par l'identifiant de votre formulaire Formspree -->
+    <p class="mail reveal">Ou écrivez-nous directement : <a href="mailto:contact.comstory@gmail.com">contact.comstory@gmail.com</a></p>
     <form id="form-contact" action="https://formspree.io/f/xaejooop" method="POST">
       <input type="hidden" name="_subject" value="Nouvelle demande depuis comstory.fr">
       <label>Nom et prénom<input name="nom" autocomplete="name" required></label>
@@ -366,6 +391,7 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
       <label class="full">Lien Instagram ou site (facultatif)<input name="liens" placeholder="instagram.com/… ou www.…"></label>
       <label class="full">Votre projet en quelques lignes<textarea name="message" required></textarea></label>
       <button type="submit" class="pill pill-nuit full">Envoyer ma demande →</button>
+      <p class="full" style="margin:0;font-size:13px;color:var(--gris)">En envoyant ce formulaire, vous acceptez que vos informations soient utilisées pour vous recontacter. <a href="confidentialite.html" style="color:var(--petrole)">Politique de confidentialité</a>.</p>
       <p id="form-retour" class="full" role="status" style="margin:0;font-size:15px;min-height:1em"></p>
     </form>
   </div>
@@ -381,11 +407,11 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
         <span style="font-size:13px;opacity:.7">Intervention à Paris, Marne-la-Vallée, Seine-et-Marne (77) et dans toute l'Île-de-France</span>
       </div>
       <div class="cols">
-        <div><strong>Agence</strong><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#contact">Contact</a></div>
-        <div><strong>Suivez-nous</strong><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Google</a></div>
+        <div><strong>Agence</strong><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+        <div><strong>Contact</strong><a href="mailto:contact.comstory@gmail.com">contact.comstory@gmail.com</a><a href="#faq">Questions fréquentes</a><a href="#contact">Demander un rendez-vous</a></div>
       </div>
     </div>
-    <div class="bas"><span>© 2026 ComStory</span><span>Mentions légales · Confidentialité · Cookies</span></div>
+    <div class="bas"><span>© 2026 ComStory</span><span><a href="confidentialite.html">Politique de confidentialité</a></span></div>
   </div>
 </footer>
 
@@ -425,7 +451,7 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
       b.disabled = true; r.style.color = ''; r.textContent = 'Envoi en cours…';
       try {
         const rep = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } });
-        if (rep.ok) { f.reset(); r.style.color = 'var(--petrole)'; r.textContent = 'Merci ! Votre demande est bien envoyée, nous vous répondons sous 48 h.'; }
+        if (rep.ok) { f.reset(); r.style.color = 'var(--petrole)'; r.textContent = 'Merci ! Votre demande est bien envoyée, nous vous répondons sous 24 h.'; }
         else throw new Error();
       } catch (_) {
         r.style.color = '#B3261E'; r.textContent = "L'envoi n'a pas fonctionné. Réessayez ou écrivez-nous à contact.comstory@gmail.com.";
