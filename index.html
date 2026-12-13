@@ -345,7 +345,8 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
     <h2 class="reveal" style="margin-top:20px">On passe <em>à l'action</em> ?</h2>
     <p class="sub reveal">Parlez-nous de votre projet. Réponse sous 24 h, sans engagement.</p>
     <!-- Remplacez VOTRE_ID par l'identifiant de votre formulaire Formspree -->
-    <form action="https://formspree.io/f/VOTRE_ID" method="POST">
+    <form id="form-contact" action="https://formspree.io/f/xaejooop" method="POST">
+      <input type="hidden" name="_subject" value="Nouvelle demande depuis comstory.fr">
       <label>Nom et prénom<input name="nom" autocomplete="name" required></label>
       <label>Entreprise<input name="entreprise" autocomplete="organization"></label>
       <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
@@ -365,6 +366,7 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
       <label class="full">Lien Instagram ou site (facultatif)<input name="liens" placeholder="instagram.com/… ou www.…"></label>
       <label class="full">Votre projet en quelques lignes<textarea name="message" required></textarea></label>
       <button type="submit" class="pill pill-nuit full">Envoyer ma demande →</button>
+      <p id="form-retour" class="full" role="status" style="margin:0;font-size:15px;min-height:1em"></p>
     </form>
   </div>
 </section>
@@ -411,6 +413,26 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
     entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('vu'); io.unobserve(e.target); } });
   }, { threshold: 0.15 });
   document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+<script>
+  // Envoi du formulaire de contact sans quitter la page
+  {
+    const f = document.getElementById('form-contact');
+    const r = document.getElementById('form-retour');
+    if (f) f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const b = f.querySelector('button[type=submit]');
+      b.disabled = true; r.style.color = ''; r.textContent = 'Envoi en cours…';
+      try {
+        const rep = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } });
+        if (rep.ok) { f.reset(); r.style.color = 'var(--petrole)'; r.textContent = 'Merci ! Votre demande est bien envoyée, nous vous répondons sous 48 h.'; }
+        else throw new Error();
+      } catch (_) {
+        r.style.color = '#B3261E'; r.textContent = "L'envoi n'a pas fonctionné. Réessayez ou écrivez-nous à contact.comstory@gmail.com.";
+      }
+      b.disabled = false;
+    });
+  }
 </script>
 </body>
 </html>
