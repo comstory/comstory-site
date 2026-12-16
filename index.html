@@ -73,7 +73,8 @@ img{max-width:100%;display:block}
 
 /* Menu flottant */
 header{position:fixed;top:16px;left:0;right:0;z-index:50;display:flex;justify-content:center;padding:0 16px;pointer-events:none}
-nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(940px,100%);padding:10px 10px 10px 22px;border-radius:999px;background:rgba(15,27,45,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 32px rgba(0,0,0,.18)}
+nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(1080px,100%);padding:10px 10px 10px 22px;border-radius:999px;background:rgba(15,27,45,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 32px rgba(0,0,0,.18)}
+nav .logo{flex:none}
 nav .logo img{height:30px;width:auto}
 nav .links{display:flex;gap:22px;font-size:13px;font-weight:500;white-space:nowrap}
 nav .links a{color:#F3EEE6;text-decoration:none}
@@ -231,6 +232,22 @@ h2 em{color:var(--petrole)}
 .inclus-f{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin:40px 0 0;padding:0;list-style:none;font-size:15px;color:var(--texte)}
 .inclus-f li::before{content:"✓ ";color:var(--petrole);font-weight:700}
 
+/* Outils digitaux */
+.outils{position:relative;z-index:2;background:#fff;padding:120px 24px;border-top:1px solid var(--ligne)}
+.outils .tete{text-align:center;max-width:760px;margin:0 auto}
+.outils .tete p{margin:20px 0 0;font-size:17px;line-height:1.6;color:var(--texte)}
+.grille-o{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin-top:56px}
+.outil{display:flex;flex-direction:column;gap:12px;padding:28px;border-radius:24px;background:var(--beige-2);border:1px solid var(--ligne)}
+.outil .ico{width:48px;height:48px;border-radius:14px;background:var(--nuit);color:var(--sable);display:flex;align-items:center;justify-content:center;font-size:22px}
+.outil h3{margin:0;font-family:'Fraunces',serif;font-weight:400;font-size:24px;line-height:1.15}
+.outil p{margin:0;font-size:15px;line-height:1.55;color:var(--texte);flex:1}
+.outil .bas-o{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:14px;border-top:1px solid var(--ligne)}
+.outil .bas-o > span:last-child{white-space:nowrap}
+.outil .bas-o .dispo{white-space:nowrap}
+.outil .bas-o strong{font-family:'Fraunces',serif;font-weight:400;font-size:24px}
+.outil .bas-o small{font-size:13px;color:var(--gris)}
+.outil .dispo{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--petrole)}
+
 /* Agence (bloc pétrole) */
 .agence{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:820px;padding:0 24px;color:#fff;background:var(--petrole-2);overflow:hidden}
 .agence .bg{position:absolute;inset:0;background:#1F4A55 url(photos/agence.jpg) center 30%/cover no-repeat}
@@ -335,6 +352,8 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
 .reveal.vu{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}.cue{animation:none}}
 @media (max-width:900px){nav .links,.hide-m{display:none}form{grid-template-columns:1fr}.panel{position:relative}.bento{grid-template-columns:1fr 1fr;grid-auto-rows:180px}}
+@media (max-width:1240px){nav .links{gap:14px;font-size:12px}}
+@media (max-width:1100px){nav .links{display:none}}
 @media (max-width:560px){.ligne-t{padding:18px 20px}.formule{padding:32px 24px}.valeur .barre{font-size:32px}}
 </style>
 </head>
@@ -348,6 +367,7 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
       <a href="#services">Services</a>
       <a href="#tarifs">Tarifs</a>
       <a href="#formations">Formations</a>
+      <a href="#outils">Outils</a>
       <a href="#realisations">Réalisations</a>
       <a href="#branding-personnel">Branding personnel</a>
     </div>
@@ -551,6 +571,27 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
   </div>
 </section>
 
+<section id="outils" class="outils">
+  <div class="wrap">
+    <div class="tete">
+      <span class="label reveal" style="color:var(--gris)">Outils digitaux</span>
+      <h2 class="reveal">Des outils qui <em>travaillent pour vous</em></h2>
+      <p class="reveal">Plus d'avis, des clients fidèles, moins de temps perdu : des outils simples, installés et suivis pour vous. Chaque outil est mis en place sur demande, adapté à votre activité.</p>
+    </div>
+    <div class="grille-o">
+      <div class="outil reveal"><span class="ico" aria-hidden="true">★</span><h3>Avis Google automatiques</h3><p>Un QR code au comptoir et un message après chaque visite : vos clients satisfaits laissent un avis 5 étoiles, les remarques négatives vous arrivent en privé.</p><div class="bas-o"><span class="dispo">Sur demande</span><span><strong>29 €</strong> <small>/ mois</small></span></div></div>
+      <div class="outil reveal"><span class="ico" aria-hidden="true">♥</span><h3>Carte de fidélité digitale</h3><p>Vos clients scannent un QR code et cumulent leurs points sur leur téléphone : « 10e soin offert », « café offert ». Fini les cartes papier.</p><div class="bas-o"><span class="dispo">Sur demande</span><span><strong>dès 29 €</strong> <small>/ mois</small></span></div></div>
+      <div class="outil reveal"><span class="ico" aria-hidden="true">▦</span><h3>Menu ou carte en QR code</h3><p>Votre menu ou vos prestations en ligne, que vous modifiez vous-même en un clic : prix, plats du jour, nouveautés.</p><div class="bas-o"><span class="dispo">Sur demande</span><span><strong>19 €</strong> <small>/ mois</small></span></div></div>
+      <div class="outil reveal"><span class="ico" aria-hidden="true">✦</span><h3>Contenus IA du mois</h3><p>Chaque mois, vos publications prêtes à poster : textes, visuels et idées de Reels adaptés à votre activité.</p><div class="bas-o"><span class="dispo">Sur demande</span><span><strong>dès 39 €</strong> <small>/ mois</small></span></div></div>
+      <div class="outil reveal"><span class="ico" aria-hidden="true">✉</span><h3>Assistant de réponses automatiques</h3><p>Un assistant sur votre site ou Instagram qui répond jour et nuit aux questions fréquentes : horaires, prix, réservation.</p><div class="bas-o"><span class="dispo">Sur demande</span><span><strong>49 €</strong> <small>/ mois</small></span></div></div>
+      <div class="outil reveal"><span class="ico" aria-hidden="true">▤</span><h3>Organisation sur Notion</h3><p>Un espace sur mesure pour gérer clients, rendez-vous, devis, tâches et planning d'équipe, sur téléphone et ordinateur. Formation d'1 h incluse.</p><div class="bas-o"><span class="dispo">Sur demande</span><span><strong>390 €</strong> <small>une fois</small></span></div></div>
+      <div class="outil reveal"><span class="ico" aria-hidden="true">⧉</span><h3>Modèles Notion prêts à l'emploi</h3><p>Planning de contenu, gestion de clients, organisation freelance : des modèles à dupliquer et utiliser tout de suite.</p><div class="bas-o"><span class="dispo">Sur demande</span><span><strong>dès 19 €</strong> <small>le modèle</small></span></div></div>
+    </div>
+    <p class="petit reveal" style="text-align:center">Outils mis en place sur demande. Abonnements sans engagement. TVA non applicable, art. 293 B du CGI.</p>
+    <div style="text-align:center;margin-top:28px"><a href="#contact" class="pill pill-nuit reveal" data-service="Outils digitaux">Demander un outil →</a></div>
+  </div>
+</section>
+
 <section id="tarifs" class="tarifs">
   <div class="wrap">
     <div class="reveal"><span class="label" style="color:var(--gris)">Tarifs</span><h2>Tous nos prix, <em>en un coup d'œil</em></h2></div>
@@ -571,6 +612,14 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
       <div class="ligne-t"><div class="nom"><strong>Gérer son business seul grâce à l'IA</strong><span>1 journée</span></div><span class="p">590 € <small>/ 490 € en ligne</small></span></div>
       <div class="ligne-t"><div class="nom"><strong>Créer son site internet (WordPress / Shopify)</strong><span>2 jours</span></div><span class="p">790 € <small>/ 690 € en ligne</small></span></div>
       <div class="ligne-t"><div class="nom"><strong>La formation complète</strong><span>5 jours, les 3 formations</span></div><span class="p">1 990 € <small>/ 1 690 € en ligne</small></span></div>
+      <div class="groupe">Outils digitaux (sur demande)</div>
+      <div class="ligne-t"><div class="nom"><strong>Avis Google automatiques</strong><span>QR code et message après chaque visite</span></div><span class="p">29 € <small>/ mois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Carte de fidélité digitale</strong><span>Points sur téléphone, sans carte papier</span></div><span class="p"><small>dès</small> 29 € <small>/ mois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Menu ou carte en QR code</strong><span>Modifiable par vous en un clic</span></div><span class="p">19 € <small>/ mois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Contenus IA du mois</strong><span>Publications prêtes à poster</span></div><span class="p"><small>dès</small> 39 € <small>/ mois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Assistant de réponses automatiques</strong><span>Sur votre site ou Instagram</span></div><span class="p">49 € <small>/ mois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Organisation sur Notion</strong><span>Espace sur mesure + 1 h de formation</span></div><span class="p">390 € <small>une fois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Modèles Notion</strong><span>Prêts à l'emploi</span></div><span class="p"><small>dès</small> 19 €</span></div>
       <div class="groupe">Community management</div>
       <div class="ligne-t"><div class="nom"><strong>Pack Lancement</strong><span>Audit, shooting, 30 photos, 4 Reels, 4 stories</span></div><span class="p">450 € <small>une fois</small></span></div>
       <div class="ligne-t"><div class="nom"><strong>Essentiel</strong><span>10 publications dont 6 Reels, 10 stories, 1 shooting tous les 2 mois</span></div><span class="p">750 € <small>/ mois</small></span></div>
@@ -737,6 +786,7 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
           <option>Formation IA</option>
           <option>Formation site internet</option>
           <option>Formation complète</option>
+          <option>Outils digitaux</option>
           <option>Je ne sais pas encore</option>
         </select>
       </label>
@@ -759,7 +809,7 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
         <span style="font-size:13px;opacity:.7">8 bis rue Abel, 75012 Paris</span>
       </div>
       <div class="cols">
-        <div><strong>Agence</strong><a href="#offre">L'offre tout compris</a><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#formations">Formations</a><a href="#methode">Méthode</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+        <div><strong>Agence</strong><a href="#offre">L'offre tout compris</a><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#formations">Formations</a><a href="#outils">Outils digitaux</a><a href="#methode">Méthode</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
         <div><strong>Contact</strong><a href="mailto:contact.comstory@gmail.com">contact.comstory@gmail.com</a><a href="#faq">Questions fréquentes</a><a href="#contact">Demander un rendez-vous</a></div>
       </div>
     </div>
