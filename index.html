@@ -28,7 +28,7 @@ img{max-width:100%;display:block}
 
 /* Menu flottant */
 header{position:fixed;top:16px;left:0;right:0;z-index:50;display:flex;justify-content:center;padding:0 16px;pointer-events:none}
-nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(880px,100%);padding:10px 10px 10px 22px;border-radius:999px;background:rgba(15,27,45,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 32px rgba(0,0,0,.18)}
+nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(940px,100%);padding:10px 10px 10px 22px;border-radius:999px;background:rgba(15,27,45,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 32px rgba(0,0,0,.18)}
 nav .logo img{height:30px;width:auto}
 nav .links{display:flex;gap:22px;font-size:13px;font-weight:500;white-space:nowrap}
 nav .links a{color:#F3EEE6;text-decoration:none}
@@ -65,6 +65,80 @@ h2 em{color:var(--petrole)}
 .photo img{width:100%;height:100%;object-fit:cover}
 .photo:has(img){padding:0}
 .photo{flex:1 1 380px;aspect-ratio:1/1;max-height:72vh;border-radius:24px;background:var(--beige);overflow:hidden;color:var(--gris);font-size:12px;padding:20px}
+
+/* Prix affichés sur les services */
+.tarif{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;align-self:flex-start;padding:12px 22px;border-radius:999px;background:var(--nuit);color:#fff}
+.tarif strong{font-family:'Fraunces',serif;font-weight:400;font-size:26px;line-height:1}
+.tarif span{font-size:13px;color:var(--sable)}
+
+/* Offre tout compris */
+.offre{position:relative;z-index:2;background:var(--beige-2);padding:120px 24px}
+.offre .tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px}
+.offre .tete .txt{flex:1 1 520px;display:flex;flex-direction:column;gap:18px}
+.offre h2{margin:0;font-size:clamp(44px,6vw,88px);line-height:1}
+.offre .accroche{margin:0;font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:clamp(22px,2.4vw,30px);line-height:1.35;color:var(--petrole)}
+.prixbox{flex:0 1 320px;background:var(--nuit);color:#fff;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:6px}
+.prixbox .n{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(56px,6vw,80px);line-height:1}
+.prixbox small{font-size:14px;color:var(--sable)}
+.prixbox .pill{margin-top:18px}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px;margin-top:56px}
+.tuile{position:relative;margin:0;border-radius:20px;overflow:hidden;background:var(--beige)}
+.tuile img{width:100%;height:100%;object-fit:cover}
+.tuile figcaption{position:absolute;left:12px;right:12px;bottom:12px;padding:10px 14px;border-radius:14px;background:rgba(15,27,45,.74);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-size:14px;font-weight:600;line-height:1.35}
+.t-big{grid-column:span 2;grid-row:span 2}
+.t-wide{grid-column:span 2}
+.cartes{background:var(--sable)}
+.mock{position:absolute;border-radius:8px;box-shadow:0 14px 30px rgba(15,27,45,.25)}
+.m1{width:44%;aspect-ratio:85/55;left:9%;top:14%;background:var(--nuit);transform:rotate(-8deg);display:flex;align-items:center;justify-content:center}
+.m1 img{width:62%;height:auto}
+.m2{height:72%;aspect-ratio:3/4;right:10%;top:6%;background:#fff;transform:rotate(6deg);display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 12px}
+.m2 img{width:80%;height:auto}
+.m2 i{display:block;width:80%;height:6px;border-radius:3px;background:var(--beige)}
+.m2 i.c{height:40%;border-radius:6px;background:var(--petrole)}
+.inclus{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 40px;margin:64px 0 0;padding:0;list-style:none}
+.inclus li{display:flex;gap:14px;font-size:16px;line-height:1.55;color:var(--texte);padding:16px 0;border-top:1px solid var(--ligne)}
+.inclus li::before{content:"✓";flex:none;color:var(--petrole);font-weight:700}
+.inclus strong{color:var(--nuit)}
+.inclus .offert{color:var(--petrole)}
+.valeur{margin-top:48px;display:flex;flex-wrap:wrap;align-items:center;gap:24px;background:#fff;border-radius:24px;padding:28px 32px}
+.valeur p{margin:0;flex:1 1 420px;font-size:16px;line-height:1.6;color:var(--texte)}
+.valeur .barre{font-family:'Fraunces',serif;font-size:40px;color:var(--gris);text-decoration:line-through;text-decoration-thickness:2px}
+.petit{margin:24px 0 0;font-size:13px;color:var(--gris)}
+
+/* Formules community management */
+.formules{position:relative;z-index:2;background:#fff;padding:120px 24px;border-top:1px solid var(--ligne)}
+.formules .tete{text-align:center;max-width:720px;margin:0 auto}
+.formules .tete p{margin:20px 0 0;font-size:17px;line-height:1.6;color:var(--texte)}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:56px;align-items:stretch}
+.formule{position:relative;display:flex;flex-direction:column;gap:14px;padding:36px 32px;border-radius:28px;background:var(--beige-2);border:1px solid var(--ligne)}
+.formule.star{background:var(--nuit);color:#fff;border-color:var(--nuit)}
+.formule .badge{position:absolute;top:-14px;left:32px;padding:6px 14px;border-radius:999px;background:var(--sable);color:var(--nuit);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.formule h3{margin:0;font-family:'Fraunces',serif;font-weight:400;font-size:34px}
+.formule .pour{margin:0;font-size:15px;line-height:1.5;color:var(--texte)}
+.formule.star .pour{color:#D9CDB8}
+.formule .n{font-family:'Fraunces',serif;font-weight:300;font-size:56px;line-height:1}
+.formule .n small{font-family:'Manrope',sans-serif;font-size:15px;font-weight:500;color:var(--gris)}
+.formule.star .n small{color:var(--sable)}
+.formule ul{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;flex:1}
+.formule li{display:flex;gap:10px;font-size:15px;line-height:1.5}
+.formule li::before{content:"✓";color:var(--petrole);font-weight:700}
+.formule.star li::before{color:var(--sable)}
+.formule .pill{margin-top:12px}
+.formule.star .pill-sable:hover{background:#fff;color:var(--nuit)}
+
+/* Tableau des tarifs */
+.tarifs{position:relative;z-index:2;background:var(--beige);padding:120px 24px}
+.tableau{margin-top:48px;border-radius:24px;overflow:hidden;background:#fff}
+.ligne-t{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;padding:22px 28px;border-top:1px solid var(--ligne)}
+.ligne-t:first-child{border-top:0}
+.ligne-t .nom{flex:1 1 300px;display:flex;flex-direction:column;gap:4px}
+.ligne-t .nom strong{font-size:17px}
+.ligne-t .nom span{font-size:14px;color:var(--gris);line-height:1.5}
+.ligne-t .p{font-family:'Fraunces',serif;font-size:28px;white-space:nowrap}
+.ligne-t .p small{font-family:'Manrope',sans-serif;font-size:13px;color:var(--gris)}
+.ligne-t.phare{background:var(--nuit);color:#fff}
+.ligne-t.phare .nom span,.ligne-t.phare .p small{color:var(--sable)}
+.groupe{padding:14px 28px;background:var(--beige-2);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--petrole);font-weight:700;border-top:1px solid var(--ligne)}
 
 /* Agence (bloc pétrole) */
 .agence{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:820px;padding:0 24px;color:#fff;background:var(--petrole-2);overflow:hidden}
@@ -154,7 +228,8 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
 .reveal{opacity:0;transform:translateY(48px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
 .reveal.vu{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}.cue{animation:none}}
-@media (max-width:900px){nav .links,.hide-m{display:none}form{grid-template-columns:1fr}.panel{position:relative}}
+@media (max-width:900px){nav .links,.hide-m{display:none}form{grid-template-columns:1fr}.panel{position:relative}.bento{grid-template-columns:1fr 1fr;grid-auto-rows:180px}}
+@media (max-width:560px){.ligne-t{padding:18px 20px}.formule{padding:32px 24px}.valeur .barre{font-size:32px}}
 </style>
 </head>
 <body>
@@ -163,10 +238,11 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
   <nav aria-label="Menu principal">
     <a href="#accueil" class="logo" aria-label="ComStory, accueil"><img src="logo-comstory-blanc.png" alt="ComStory"></a>
     <div class="links">
+      <a href="#offre">L'offre tout compris</a>
       <a href="#services">Services</a>
+      <a href="#tarifs">Tarifs</a>
       <a href="#realisations">Réalisations</a>
       <a href="#branding-personnel">Branding personnel</a>
-      <a href="#agence">L'agence</a>
     </div>
     <a href="#contact" class="pill pill-sable">Prendre rendez-vous</a>
   </nav>
@@ -179,8 +255,57 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
   <h1 class="reveal"><img src="logo-comstory-blanc.png" alt="ComStory" class="hero-logo"></h1>
   <p class="kicker serif reveal">Rendez votre marque <em>visible</em></p>
   <p class="intro reveal">Réseaux sociaux, photos, vidéos, site internet et référencement Google : on rend votre entreprise visible là où vos clients vous cherchent.</p>
-  <a href="#services" class="pill pill-sable reveal" style="margin-top:36px">Découvrir nos services</a>
+  <a href="#offre" class="pill pill-sable reveal" style="margin-top:36px">Découvrir l'offre tout compris</a>
   <div class="cue label" aria-hidden="true">Défiler ↓</div>
+</section>
+
+<section id="offre" class="offre">
+  <div class="wrap">
+    <div class="tete">
+      <div class="txt">
+        <span class="label reveal" style="color:var(--petrole)">L'offre tout compris</span>
+        <h2 class="reveal">Pack Visibilité <em>Totale</em></h2>
+        <p class="accroche reveal">Votre entreprise prête à être vue, de A à Z, en un seul pack.</p>
+        <p class="reveal" style="margin:0;font-size:17px;line-height:1.65;color:var(--texte);max-width:560px">Vous lancez votre activité ou votre image ne vous ressemble plus ? On s'occupe de tout : votre stratégie, votre identité, votre site, votre fiche Google, vos photos, vos vidéos et un premier mois sur les réseaux sociaux.</p>
+      </div>
+      <div class="prixbox reveal">
+        <span class="label" style="color:var(--sable)">Paiement unique</span>
+        <span class="n">1 960 €</span>
+        <small>Tout est inclus, sans abonnement</small>
+        <a href="#contact" class="pill pill-sable" data-service="Pack Visibilité Totale (1 960 €)">Je veux ce pack →</a>
+      </div>
+    </div>
+
+    <div class="bento">
+      <figure class="tuile t-big reveal"><img src="photos/s1.jpg" style="object-position:50% 52%" alt="Site internet présenté sur un ordinateur portable" loading="lazy"><figcaption>Site internet vitrine, création ou refonte</figcaption></figure>
+      <figure class="tuile reveal"><img src="photos/s0b.jpg" style="object-position:50% 45%" alt="Présentation d'un plan d'action en réunion" loading="lazy"><figcaption>Audit &amp; plan d'action</figcaption></figure>
+      <figure class="tuile reveal"><img src="photos/s3.jpg" style="object-position:50% 72%" alt="Appareil photo professionnel pendant un shooting" loading="lazy"><figcaption>Shooting photo</figcaption></figure>
+      <figure class="tuile reveal"><img src="photos/s4.jpg" style="object-position:50% 60%" alt="Tournage vidéo en cuisine" loading="lazy"><figcaption>Shooting vidéo</figcaption></figure>
+      <figure class="tuile reveal"><img src="photos/s5.jpg" style="object-position:50% 48%" alt="Fiche Google Maps affichée sur un téléphone" loading="lazy"><figcaption>Fiche Google</figcaption></figure>
+      <figure class="tuile t-wide reveal"><img src="photos/s2.jpg" style="object-position:50% 50%" alt="Contenus réseaux sociaux et charte graphique" loading="lazy"><figcaption>Branding + 1 mois de communication</figcaption></figure>
+      <figure class="tuile t-wide cartes reveal" aria-label="Supports imprimés offerts">
+        <div class="mock m1"><img src="logo-comstory-blanc.png" alt=""></div>
+        <div class="mock m2"><img src="logo-comstory.png" alt=""><i class="c"></i><i></i><i></i><i></i></div>
+        <figcaption>Offerts : logo, carte de visite, dépliant, carte</figcaption>
+      </figure>
+    </div>
+
+    <ul class="inclus">
+      <li class="reveal"><span><strong>Audit complet et plan d'action</strong> : on analyse vos besoins, vos problématiques et on met en place les solutions.</span></li>
+      <li class="reveal"><span><strong>Branding, création ou refonte</strong> : logo, couleurs, typographies et mini-charte graphique.</span></li>
+      <li class="reveal"><span><strong>Site internet vitrine, création ou refonte</strong> : jusqu'à 5 pages, adapté au mobile.</span></li>
+      <li class="reveal"><span><strong>Fiche Google My Business</strong> créée et optimisée pour être trouvé près de chez vous.</span></li>
+      <li class="reveal"><span><strong>1 shooting photo + 1 shooting vidéo</strong> professionnels.</span></li>
+      <li class="reveal"><span><strong>1 mois de formule Essentiel</strong> : calendrier éditorial selon votre niche, 10 publications dont 6 Reels et 10 stories sur Instagram, Facebook et TikTok.</span></li>
+      <li class="reveal"><span class="offert"><strong>Offerts</strong> : logo, carte de visite, dépliant, carte intérieure et extérieure.</span></li>
+    </ul>
+
+    <div class="valeur reveal">
+      <span class="barre">1 950 €</span>
+      <p>Pris séparément, l'audit (150 €), un mois d'Essentiel (750 €), le shooting photo (250 €), le shooting vidéo (dès 450 €) et un mois de référencement Google (350 €) font déjà <strong>1 950 €</strong>. Avec le pack, <strong>le site, le branding et tous vos supports sont en plus</strong>.</p>
+    </div>
+    <p class="petit">Nom de domaine, hébergement et impression des supports à la charge du client. TVA non applicable, art. 293 B du CGI.</p>
+  </div>
 </section>
 
 <section id="services">
@@ -190,34 +315,114 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
   </div>
 
   <a href="#contact" class="panel"><div class="inner">
-    <div class="txt reveal"><span class="label">01 — Construire</span><h3>Stratégie &amp; plan d'action</h3><p>Audit, analyse de vos concurrents et plan concret sur 3 mois.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="txt reveal"><span class="label">01 — Construire</span><h3>Audit &amp; plan d'action</h3><p>On regarde où vous en êtes et ce dont vous avez besoin : vos problématiques, les solutions, puis un plan d'action concret à mettre en place.</p><div class="tarif"><strong>150 €</strong><span>l'audit complet</span></div><span class="more">Parler de votre projet <span>→</span></span></div>
     <div class="photo"><img src="photos/s0b.jpg" style="object-position:50% 45%" alt="Présentation d'une stratégie de communication en réunion" loading="lazy"></div>
   </div></a>
 
-  <a href="#contact" class="panel"><div class="inner">
-    <div class="txt reveal"><span class="label">02 — Animer</span><h3>Community management</h3><p>Vos réseaux animés chaque semaine, avec un contenu qui vous ressemble.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+  <a href="#formules" class="panel"><div class="inner">
+    <div class="txt reveal"><span class="label">02 — Animer</span><h3>Community management</h3><p>Vos réseaux Instagram, Facebook et TikTok animés toute l'année, avec un calendrier éditorial pensé pour votre niche.</p><div class="tarif"><strong>dès 450 €</strong><span>3 formules au choix</span></div><span class="more">Voir les formules <span>→</span></span></div>
     <div class="photo"><img src="photos/s2.jpg" style="object-position:50% 50%" alt="Création de contenu : site mobile, profil Instagram et charte ComStory" loading="lazy"></div>
   </div></a>
 
   <a href="#contact" class="panel"><div class="inner">
-    <div class="txt reveal"><span class="label">03 — Montrer</span><h3>Shooting photo</h3><p>Vos lieux, vos produits et vos équipes, photographiés avec un appareil professionnel.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="txt reveal"><span class="label">03 — Montrer</span><h3>Shooting photo</h3><p>Photos professionnelles ou portraits personnels : 30 photos retouchées et une vidéo montée, livrées prêtes à publier.</p><div class="tarif"><strong>250 €</strong><span>la séance</span></div><span class="more">Parler de votre projet <span>→</span></span></div>
     <div class="photo"><img src="photos/s3.jpg" style="object-position:50% 72%" alt="Appareil photo Canon posé sur un ordinateur, shooting en cours" loading="lazy"></div>
   </div></a>
 
   <a href="#contact" class="panel"><div class="inner">
-    <div class="txt reveal"><span class="label">04 — Captiver</span><h3>Vidéo &amp; montage</h3><p>Reels, TikTok et vidéos de présentation, tournés et montés sur mesure.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="txt reveal"><span class="label">04 — Captiver</span><h3>Shooting vidéo &amp; montage</h3><p>Reels, TikTok et vidéos de présentation, tournés et montés pour vous. Le prix dépend du nombre de vidéos et du montage souhaité, simple ou très travaillé.</p><div class="tarif"><strong>dès 450 €</strong><span>sur devis</span></div><span class="more">Parler de votre projet <span>→</span></span></div>
     <div class="photo"><img src="photos/s4.jpg" style="object-position:50% 60%" alt="Chef dressant une assiette en cuisine, tournage vidéo" loading="lazy"></div>
   </div></a>
 
   <a href="#contact" class="panel"><div class="inner">
-    <div class="txt reveal"><span class="label">05 — Convertir</span><h3>Création &amp; refonte de site</h3><p>Sites vitrines et boutiques en ligne, pensés pour transformer vos visiteurs en clients.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="txt reveal"><span class="label">05 — Convertir</span><h3>Création &amp; refonte de site</h3><p>Sites vitrines et boutiques en ligne, pensés pour transformer vos visiteurs en clients.</p><div class="tarif"><strong>Sur devis</strong><span>ou inclus dans le Pack Visibilité Totale</span></div><span class="more">Parler de votre projet <span>→</span></span></div>
     <div class="photo"><img src="photos/s1.jpg" style="object-position:50% 52%" alt="Refonte de site ComStory présentée sur un ordinateur portable" loading="lazy"></div>
   </div></a>
 
   <a href="#contact" class="panel"><div class="inner">
-    <div class="txt reveal"><span class="label">06 — Être trouvé</span><h3>Référencement Google</h3><p>Fiche Google optimisée, plus d'avis clients et SEO local : quand on cherche votre métier dans votre ville, c'est vous qu'on trouve.</p><span class="more">Parler de votre projet <span>→</span></span></div>
+    <div class="txt reveal"><span class="label">06 — Être trouvé</span><h3>Fiche Google My Business</h3><p>On optimise votre fiche en profondeur chaque mois (infos, photos, catégories, avis, publications) pour vous faire remonter dans les premiers résultats quand on cherche votre métier près de chez vous.</p><div class="tarif"><strong>350 €</strong><span>par mois</span></div><span class="more">Parler de votre projet <span>→</span></span></div>
     <div class="photo"><img src="photos/s5.jpg" style="object-position:50% 48%" alt="Recherche « Massage Paris » sur Google Maps affichée sur un téléphone" loading="lazy"></div>
   </div></a>
+</section>
+
+<section id="formules" class="formules">
+  <div class="wrap">
+    <div class="tete">
+      <span class="label reveal" style="color:var(--gris)">Community management</span>
+      <h2 class="reveal">Choisissez votre <em>formule</em></h2>
+      <p class="reveal">Pour avoir des résultats, il faut publier souvent et régulièrement. Chaque formule comprend un calendrier éditorial étudié selon votre niche, sur Instagram, Facebook et TikTok.</p>
+    </div>
+    <div class="grille">
+      <div class="formule reveal">
+        <h3>Pack Lancement</h3>
+        <p class="pour">Pour tester notre travail et repartir avec du contenu professionnel.</p>
+        <span class="n">450 € <small>une seule fois</small></span>
+        <ul>
+          <li>Audit du compte et stratégie selon votre niche</li>
+          <li>1 shooting photo et vidéo (environ 2 h)</li>
+          <li>30 photos retouchées livrées</li>
+          <li>4 Reels montés</li>
+          <li>4 stories</li>
+          <li>Contenus adaptés à Instagram, Facebook et TikTok</li>
+        </ul>
+        <a href="#contact" class="pill pill-nuit" data-service="Pack Lancement (450 €)">Choisir ce pack</a>
+      </div>
+      <div class="formule star reveal">
+        <span class="badge">Recommandée</span>
+        <h3>Essentiel</h3>
+        <p class="pour">Pour être présent chaque semaine et faire grandir votre compte.</p>
+        <span class="n">750 € <small>/ mois</small></span>
+        <ul>
+          <li>Calendrier éditorial selon votre niche</li>
+          <li>10 publications par mois, dont 6 Reels</li>
+          <li>10 stories par mois</li>
+          <li>Instagram, Facebook et TikTok</li>
+          <li>1 shooting tous les 2 mois</li>
+          <li>Rédaction et programmation des posts</li>
+          <li>Réponse aux commentaires</li>
+          <li>Bilan mensuel</li>
+        </ul>
+        <a href="#contact" class="pill pill-sable" data-service="Formule Essentiel (750 €/mois)">Choisir Essentiel</a>
+      </div>
+      <div class="formule reveal">
+        <h3>Premium</h3>
+        <p class="pour">Pour une présence quotidienne et des résultats plus rapides.</p>
+        <span class="n">950 € <small>/ mois</small></span>
+        <ul>
+          <li>Calendrier éditorial selon votre niche</li>
+          <li>1 Reel tous les 2 jours (15 par mois)</li>
+          <li>1 story par jour</li>
+          <li>Instagram, Facebook et TikTok</li>
+          <li>1 shooting par mois</li>
+          <li>Rédaction et programmation des posts</li>
+          <li>Gestion des commentaires et des messages</li>
+          <li>Bilan mensuel avec un appel</li>
+        </ul>
+        <a href="#contact" class="pill pill-nuit" data-service="Formule Premium (950 €/mois)">Choisir Premium</a>
+      </div>
+    </div>
+    <p class="petit reveal" style="text-align:center">Formules mensuelles avec engagement de 3 mois, le temps nécessaire pour voir de vrais résultats. TVA non applicable, art. 293 B du CGI.</p>
+  </div>
+</section>
+
+<section id="tarifs" class="tarifs">
+  <div class="wrap">
+    <div class="reveal"><span class="label" style="color:var(--gris)">Tarifs</span><h2>Tous nos prix, <em>en un coup d'œil</em></h2></div>
+    <div class="tableau reveal">
+      <div class="ligne-t phare"><div class="nom"><strong>Pack Visibilité Totale</strong><span>Audit, branding, site vitrine, fiche Google, shooting photo et vidéo, 1 mois d'Essentiel, supports offerts</span></div><span class="p">1 960 € <small>une fois</small></span></div>
+      <div class="groupe">À la carte</div>
+      <div class="ligne-t"><div class="nom"><strong>Audit &amp; plan d'action</strong><span>Besoins, problématiques, solutions et plan d'action</span></div><span class="p">150 €</span></div>
+      <div class="ligne-t"><div class="nom"><strong>Shooting photo</strong><span>30 photos retouchées + 1 vidéo montée</span></div><span class="p">250 €</span></div>
+      <div class="ligne-t"><div class="nom"><strong>Shooting vidéo &amp; montage</strong><span>Selon le nombre de vidéos et le niveau de montage</span></div><span class="p"><small>dès</small> 450 €</span></div>
+      <div class="ligne-t"><div class="nom"><strong>Fiche Google My Business</strong><span>Optimisation complète pour remonter dans les premiers résultats</span></div><span class="p">350 € <small>/ mois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Création ou refonte de site</strong><span>Site vitrine ou boutique en ligne</span></div><span class="p" style="font-size:22px">Sur devis</span></div>
+      <div class="groupe">Community management</div>
+      <div class="ligne-t"><div class="nom"><strong>Pack Lancement</strong><span>Audit, shooting, 30 photos, 4 Reels, 4 stories</span></div><span class="p">450 € <small>une fois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Essentiel</strong><span>10 publications dont 6 Reels, 10 stories, 1 shooting tous les 2 mois</span></div><span class="p">750 € <small>/ mois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Premium</strong><span>15 Reels, 1 story par jour, 1 shooting par mois</span></div><span class="p">950 € <small>/ mois</small></span></div>
+    </div>
+    <p class="petit">TVA non applicable, art. 293 B du CGI. Formules mensuelles avec engagement de 3 mois.</p>
+  </div>
 </section>
 
 <section id="realisations" class="real">
@@ -305,13 +510,16 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
       <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
       <label>Téléphone<input type="tel" name="telephone" autocomplete="tel"></label>
       <label class="full">Service souhaité
-        <select name="service">
-          <option>Stratégie &amp; plan d'action</option>
-          <option>Community management</option>
-          <option>Shooting photo</option>
-          <option>Vidéo &amp; montage</option>
+        <select name="service" id="service">
+          <option>Pack Visibilité Totale (1 960 €)</option>
+          <option>Audit &amp; plan d'action (150 €)</option>
+          <option>Pack Lancement (450 €)</option>
+          <option>Formule Essentiel (750 €/mois)</option>
+          <option>Formule Premium (950 €/mois)</option>
+          <option>Shooting photo (250 €)</option>
+          <option>Shooting vidéo &amp; montage (dès 450 €)</option>
           <option>Création ou refonte de site</option>
-          <option>Référencement Google</option>
+          <option>Fiche Google My Business (350 €/mois)</option>
           <option>Branding personnel</option>
           <option>Je ne sais pas encore</option>
         </select>
@@ -332,7 +540,7 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
         <span style="font-size:14px">Agence de communication · Paris &amp; Seine-et-Marne</span>
       </div>
       <div class="cols">
-        <div><strong>Agence</strong><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#contact">Contact</a></div>
+        <div><strong>Agence</strong><a href="#offre">L'offre tout compris</a><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#methode">Méthode</a><a href="#contact">Contact</a></div>
         <div><strong>Suivez-nous</strong><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Google</a></div>
       </div>
     </div>
@@ -358,6 +566,13 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
     remplir('rangee1', r1);
     remplir('rangee2', r2);
   }
+
+  // Un bouton « Choisir » présélectionne l'offre dans le formulaire
+  document.querySelectorAll('[data-service]').forEach((b) => b.addEventListener('click', () => {
+    const s = document.getElementById('service');
+    const o = [...s.options].find((x) => x.text === b.dataset.service);
+    if (o) s.value = o.value;
+  }));
 
   // Fait apparaître les textes quand ils arrivent à l'écran
   const io = new IntersectionObserver((entries) => {
