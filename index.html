@@ -185,6 +185,29 @@ h2 em{color:var(--petrole)}
 .ligne-t.phare .nom span,.ligne-t.phare .p small{color:var(--sable)}
 .groupe{padding:14px 28px;background:var(--beige-2);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--petrole);font-weight:700;border-top:1px solid var(--ligne)}
 
+/* Offre branding personnel */
+.bp-offre{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,5vw,64px);margin-top:96px;align-items:start}
+.bp-titre{margin:12px 0 0;font-family:'Fraunces',serif;font-weight:300;font-size:clamp(32px,4vw,52px);line-height:1.08}
+.bp-titre em{color:var(--petrole)}
+.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:32px}
+.compare .col{border-radius:20px;padding:24px;background:#fff}
+.compare .col strong{font-size:15px}
+.compare ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.compare li{display:flex;gap:10px;font-size:15px;line-height:1.45;color:var(--gris)}
+.compare li::before{content:"—";flex:none}
+.compare .nous{background:var(--petrole);color:#fff}
+.compare .nous li{color:#F3EEE6}
+.compare .nous li::before{content:"✓";color:var(--sable);font-weight:700}
+.bp-carte{background:var(--nuit);color:#fff;border-radius:28px;padding:36px 32px;display:flex;flex-direction:column;gap:8px}
+.bp-carte .n{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(52px,6vw,72px);line-height:1;margin-top:6px}
+.bp-carte ul{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.bp-carte li{display:flex;gap:10px;font-size:15px;line-height:1.5}
+.bp-carte li::before{content:"✓";color:var(--sable);font-weight:700}
+.bp-carte .opt{margin:18px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:14px;line-height:1.55;color:#D9CDB8}
+.bp-carte .opt strong{color:#fff}
+.bp-carte .pill{margin-top:14px}
+@media (max-width:900px){.bp-offre{grid-template-columns:1fr}}
+
 /* Agence (bloc pétrole) */
 .agence{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:820px;padding:0 24px;color:#fff;background:var(--petrole-2);overflow:hidden}
 .agence .bg{position:absolute;inset:0;background:#1F4A55 url(photos/agence.jpg) center 30%/cover no-repeat}
@@ -471,6 +494,8 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
       <div class="ligne-t"><div class="nom"><strong>Shooting photo</strong><span>30 photos retouchées + 1 vidéo montée</span></div><span class="p">250 €</span></div>
       <div class="ligne-t"><div class="nom"><strong>Shooting vidéo &amp; montage</strong><span>15 vidéos montées et livrées, au-delà sur devis</span></div><span class="p"><small>dès</small> 450 €</span></div>
       <div class="ligne-t"><div class="nom"><strong>Fiche Google My Business</strong><span>Optimisation complète pour remonter dans les premiers résultats</span></div><span class="p">350 € <small>/ mois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Branding personnel</strong><span>Entretien, shooting portrait, vidéo de présentation, biographie, profils optimisés, 10 publications</span></div><span class="p">1 200 € <small>une fois</small></span></div>
+      <div class="ligne-t"><div class="nom"><strong>Suivi branding personnel</strong><span>4 publications, 1 vidéo et mise à jour de vos profils</span></div><span class="p">550 € <small>/ mois</small></span></div>
       <div class="ligne-t"><div class="nom"><strong>Site vitrine, création ou refonte</strong><span>Sur devis, selon le nombre de pages et les fonctionnalités</span></div><span class="p"><small>dès</small> 850 €</span></div>
       <div class="ligne-t"><div class="nom"><strong>Site e-commerce, création ou refonte</strong><span>Sur devis, selon le nombre de produits et les fonctionnalités</span></div><span class="p"><small>dès</small> 1 500 €</span></div>
       <div class="groupe">Community management</div>
@@ -541,7 +566,34 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
       <figure class="reveal"><img src="photos/p11.jpg" alt="Portrait d'un dentiste dans son cabinet" loading="lazy"></figure>
     </div>
     <p class="note reveal">Pour les professions réglementées, chaque contenu respecte les règles de votre ordre et de votre déontologie.</p>
-    <a href="#contact" class="pill pill-nuit reveal" style="margin-top:32px">Construire mon image →</a>
+
+    <div class="bp-offre">
+      <div>
+        <span class="label reveal" style="color:var(--petrole)">Pourquoi c'est différent</span>
+        <h3 class="bp-titre reveal">Pas juste des photos : <em>un vrai travail réfléchi</em> pour faire connaître votre nom</h3>
+        <p class="reveal" style="margin:20px 0 0;font-size:17px;line-height:1.65;color:var(--texte)">Une entreprise vend un produit. Vous, vous vendez votre expertise et la confiance qu'on vous accorde. Ça demande beaucoup plus de travail : comprendre votre parcours, trouver ce qui vous rend unique, puis le montrer partout de la même façon.</p>
+        <div class="compare">
+          <div class="col reveal"><strong>Une prestation classique</strong><ul><li>Quelques photos</li><li>Des posts génériques</li><li>Le même contenu pour tout le monde</li><li>Chaque profil fait à part</li></ul></div>
+          <div class="col nous reveal"><strong>Le branding personnel ComStory</strong><ul><li>Un entretien pour comprendre votre histoire</li><li>Une image construite autour de vous</li><li>Une vidéo où vous parlez à vos futurs clients</li><li>Tous vos profils alignés</li><li>Votre déontologie respectée</li></ul></div>
+        </div>
+      </div>
+      <div class="bp-carte reveal">
+        <span class="label" style="color:var(--sable)">Accompagnement complet</span>
+        <span class="n">1 200 €</span>
+        <small style="color:var(--sable);font-size:14px">Paiement unique</small>
+        <ul>
+          <li>Entretien de positionnement d'1 h : parcours, valeurs, ce qui vous distingue</li>
+          <li>Shooting portrait sur place, au cabinet ou au bureau : 20 photos retouchées</li>
+          <li>Vidéo de présentation face caméra (60 à 90 secondes)</li>
+          <li>Votre biographie rédigée en 3 versions : courte, moyenne et longue</li>
+          <li>Optimisation de LinkedIn, Instagram, fiche Google et annuaires de votre métier</li>
+          <li>10 publications prêtes à poster</li>
+          <li>Chaque contenu vérifié selon les règles de votre profession</li>
+        </ul>
+        <p class="opt">En option, le suivi mensuel : <strong>550 € / mois</strong> (4 publications, 1 vidéo, mise à jour de vos profils).</p>
+        <a href="#contact" class="pill pill-sable" data-service="Branding personnel (1 200 €)">Construire mon image →</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -604,7 +656,7 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
           <option>Site vitrine (dès 850 €)</option>
           <option>Site e-commerce (dès 1 500 €)</option>
           <option>Fiche Google My Business (350 €/mois)</option>
-          <option>Branding personnel</option>
+          <option>Branding personnel (1 200 €)</option>
           <option>Je ne sais pas encore</option>
         </select>
       </label>
