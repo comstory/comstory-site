@@ -155,14 +155,14 @@ h2 em{color:var(--petrole)}
 .formules{position:relative;z-index:2;background:#fff;padding:120px 24px;border-top:1px solid var(--ligne)}
 .formules .tete{text-align:center;max-width:720px;margin:0 auto}
 .formules .tete p{margin:20px 0 0;font-size:17px;line-height:1.6;color:var(--texte)}
-.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:56px;align-items:stretch}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:24px;margin-top:56px;align-items:stretch}
 .formule{position:relative;display:flex;flex-direction:column;gap:14px;padding:36px 32px;border-radius:28px;background:var(--beige-2);border:1px solid var(--ligne)}
 .formule.star{background:var(--nuit);color:#fff;border-color:var(--nuit)}
 .formule .badge{position:absolute;top:-14px;left:32px;padding:6px 14px;border-radius:999px;background:var(--sable);color:var(--nuit);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 .formule h3{margin:0;font-family:'Fraunces',serif;font-weight:400;font-size:34px}
 .formule .pour{margin:0;font-size:15px;line-height:1.5;color:var(--texte)}
 .formule.star .pour{color:#D9CDB8}
-.formule .n{font-family:'Fraunces',serif;font-weight:300;font-size:56px;line-height:1}
+.formule .n{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(40px,3.6vw,52px);line-height:1;white-space:nowrap}
 .formule .n small{font-family:'Manrope',sans-serif;font-size:15px;font-weight:500;color:var(--gris)}
 .formule.star .n small{color:var(--sable)}
 .formule ul{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;flex:1}
@@ -331,6 +331,8 @@ section.std{position:relative;z-index:2;padding:120px 24px}
 .contact .sub{margin:24px 0 40px;font-size:17px;color:var(--texte)}
 form{max-width:640px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left}
 form .full{grid-column:1/-1}
+form > *{min-width:0}
+select,input,textarea{max-width:100%;min-width:0;width:100%}
 label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
 input,select,textarea{font:inherit;font-weight:400;font-size:15px;padding:14px 16px;border:1px solid var(--ligne);border-radius:14px;background:var(--beige-2);color:var(--nuit)}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--petrole);outline-offset:1px}
@@ -523,6 +525,21 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
         </ul>
         <a href="#contact" class="pill pill-nuit" data-service="Formule Premium (950 €/mois)">Choisir Premium</a>
       </div>
+      <div class="formule reveal">
+        <h3>Branding personnel</h3>
+        <p class="pour">Pour les professionnels qui sont leur propre marque : avocats, thérapeutes, dentistes, entrepreneurs.</p>
+        <span class="n">1 200 € <small>/ mois</small></span>
+        <ul>
+          <li>Tout le contenu du Premium</li>
+          <li>Entretien de positionnement</li>
+          <li>Shooting portrait : on se déplace chez vous, au cabinet ou au bureau</li>
+          <li>Vidéo de présentation face caméra</li>
+          <li>Biographie et profils optimisés</li>
+          <li>Contenus vérifiés selon les règles de votre profession</li>
+          <li><span><strong>En option</strong> : de nombreuses photos supplémentaires créées grâce à l'IA à partir de votre shooting</span></li>
+        </ul>
+        <a href="#branding-personnel" class="pill pill-nuit">Découvrir l'offre</a>
+      </div>
     </div>
     <p class="petit reveal" style="text-align:center">Formules mensuelles avec engagement de 3 mois, le temps nécessaire pour voir de vrais résultats. TVA non applicable, art. 293 B du CGI.</p>
   </div>
@@ -673,12 +690,12 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
     </div>
     <div class="piliers">
       <div class="pilier reveal"><span class="label" style="color:var(--petrole)">Votre histoire</span><h3>Ce qui vous rend unique</h3><p>Entretien, positionnement, valeurs, parcours : on trouve ce qui vous distingue et on l'écrit avec vos mots.</p></div>
-      <div class="pilier reveal"><span class="label" style="color:var(--petrole)">Votre image</span><h3>Une présence qui inspire confiance</h3><p>Shooting portrait express chez vous, retouché grâce à l'IA pour un rendu studio, vidéos de présentation et identité visuelle cohérente sur tous vos supports.</p></div>
+      <div class="pilier reveal"><span class="label" style="color:var(--petrole)">Votre image</span><h3>Une présence qui inspire confiance</h3><p>Shooting portrait chez vous, au cabinet ou au bureau, vidéos de présentation et identité visuelle cohérente sur tous vos supports. En option, des photos supplémentaires créées grâce à l'IA.</p></div>
       <div class="pilier reveal"><span class="label" style="color:var(--petrole)">Votre visibilité</span><h3>Un nom qu'on retient</h3><p>Instagram, Facebook, TikTok, fiche Google et site personnel, avec des contenus réguliers qui montrent votre expertise.</p></div>
     </div>
     <div class="shooting-bp">
-      <div class="reveal"><span class="label" style="color:var(--petrole)">Portraits professionnels</span><h3>Des photos comme celles-ci,<br><em style="color:var(--petrole)">sans perdre de temps</em></h3></div>
-      <p class="reveal">On se déplace à votre cabinet ou à votre bureau et on vous prend en photo en quelques minutes, tel que vous êtes. Ensuite, on retouche vos photos grâce à l'IA pour obtenir le rendu d'un vrai shooting en studio : tenue, lumière, décor. C'est bien vous, sans avoir à vous habiller, à vous préparer ni à bloquer une demi-journée. Le résultat est naturel et prêt pour votre site, vos réseaux et votre fiche Google.</p>
+      <div class="reveal"><span class="label" style="color:var(--petrole)">Portraits professionnels</span><h3>Des photos professionnelles,<br><em style="color:var(--petrole)">on se déplace</em> chez vous</h3></div>
+      <p class="reveal">Au cabinet, au bureau ou chez vous : on vient avec tout le matériel pour réaliser vos portraits. <strong>En option</strong>, on crée ensuite à partir de votre shooting de nombreuses photos supplémentaires grâce à l'IA : nouvelles tenues, nouveaux décors, nouvelles ambiances. C'est toujours vous, sans avoir à vous changer ni à refaire de séance.</p>
     </div>
     <div class="portraits">
       <figure class="reveal"><img src="photos/bp1.jpg" alt="Portrait en noir et blanc d'une femme en veste noire" loading="lazy"></figure>
@@ -714,7 +731,7 @@ footer .bas{margin-top:48px;padding-top:24px;border-top:1px solid #16404A;displa
           <li>Bilan mensuel avec un appel</li>
           <li>Chaque contenu vérifié selon les règles de votre profession</li>
         </ul>
-        <p class="opt">En option : <strong>publicité payante (Meta Ads, TikTok Ads)</strong> pour toucher plus de monde. Sur devis, budget publicitaire à part.</p>
+        <p class="opt">En option : <strong>photos supplémentaires créées grâce à l'IA</strong> à partir de votre shooting (nouvelles tenues, nouveaux décors), et <strong>publicité payante (Meta Ads, TikTok Ads)</strong> pour toucher plus de monde. Sur devis, budget publicitaire à part.</p>
         <a href="#contact" class="pill pill-sable" data-service="Branding personnel (1 200 €/mois)">Construire mon image →</a>
       </div>
     </div>
